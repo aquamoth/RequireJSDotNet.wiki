@@ -85,7 +85,6 @@ Although the above code works well and RequireJS is smart enough to load all the
 
 The xml configuration file is transformed into JavaScript code by the RequireJsHtmlHelpers extension methods, the resulting code resides in the  _RequireSetup.cshtml partial view, that is part of _Layout.cshtml:
 
-_RequireSetup.cshtml
 ``` c#
 @using RequireJS
 @{   
@@ -101,8 +100,8 @@ _RequireSetup.cshtml
         var require = {
             locale: '@Html.CurrentCulture()',
             baseUrl: '@Url.Content("~/Scripts")',
-            paths: @Html.GetRequireJsPaths(),
-            shim: @Html.GetRequireJsShim()
+            paths: '@Html.GetRequireJsPaths()',
+            shim: '@Html.GetRequireJsShim()'
         };
 
     </script>
