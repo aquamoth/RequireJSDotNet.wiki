@@ -110,4 +110,4 @@ The xml configuration file is transformed into JavaScript code by the RequireJsH
     }
 }
 ```
-Further reading [Programming with RequireJS for ASP.NET MVC](http://www.stefanprodan.eu/2012/09/intro-requirejs-for-asp-net-mvc/)
+[Original blog post](http://www.stefanprodan.eu/2012/09/intro-requirejs-for-asp-net-mvc/)
