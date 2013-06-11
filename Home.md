@@ -9,6 +9,8 @@ The RequireJS for .NET project smoothly integrates the RequireJS framework with 
 
 ### Documentation
 
-[Introducing RequireJS for ASP.NET MVC](http://www.stefanprodan.eu/2012/09/intro-requirejs-for-asp-net-mvc/)
+* [Setup and configuration](https://github.com/stefanprodan/RequireJSDotNet/wiki/RequireJS-for-.NET-setup)
+* [Programming guide](https://github.com/stefanprodan/RequireJSDotNet/wiki/Programming-with-RequireJS-for-.NET)
 
-[Ajax Polling with Amplify and RequireJS for ASP.NET MVC](http://www.stefanprodan.eu/2012/09/ajax-polling-with-amplify-and-requirejs-for-asp-net-mvc/)
+### Showcase
+* [Ajax Polling with Amplify and RequireJS for ASP.NET MVC](http://www.stefanprodan.eu/2012/09/ajax-polling-with-amplify-and-requirejs-for-asp-net-mvc/)
