@@ -1,4 +1,4 @@
-## Welcome to the RequireJS for ASP.NET MVC wiki
+## Welcome to the RequireJS.NET wiki
 
 ### Introduction
 Writing modular JavaScript is the first step in bringing the front-end development closer to the server-side OOP, for a C# programmer, the Module Pattern applied to JavaScript means that you can emulate the .NET class behavior by having public/private members and methods. With [RequireJS](http://github.com/jrburke/requirejs) you can go even further, by declaring a module you can specify dependencies to other modules, the same way as you do in a .NET project when you add references to other .NET components.
