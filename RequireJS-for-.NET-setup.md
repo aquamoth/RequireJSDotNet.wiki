@@ -83,31 +83,34 @@ require([
 ```
 Although the above code works well and RequireJS is smart enough to load all the nested dependencies, I prefer to write in the require [ … ] area all the components that get loaded with a page. So it will be easier  to find out, in what pages a js component is being used, by just searching for the ‘com_name’ in all js files from the folder ~/Scripts/Controllers.
 
-The xml configuration file is transformed into JavaScript code by the RequireJsHtmlHelpers extension methods, the resulting code resides in the  _RequireSetup.cshtml partial view, that is part of _Layout.cshtml:
+The xml configuration file is transformed into JavaScript code by the RenderRequireJsSetup extension method. Inside your Layout, just before the ending body tag, render the RequireJS config using the specialized helper, like this:
 
 ``` c#
 @using RequireJS
-@{   
-    var entryPointPath = Html.RequireJsEntryPoint();
-    if(entryPointPath != null)
-    {
-    <script type="text/javascript">
-        var requireConfig = {
-            pageOptions: @ViewBag.PageOptions,
-            websiteOptions: @ViewBag.WebsiteOptions
-        };
 
-        var require = {
-            locale: '@Html.CurrentCulture()',
-            baseUrl: '@Url.Content("~/Scripts")',
-            paths: '@Html.GetRequireJsPaths()',
-            shim: '@Html.GetRequireJsShim()'
-        };
+@Html.RenderRequireJsSetup(Url.Content("~/Scripts"),
+	Url.Content("~/Scripts/require.js"),
+	Server.MapPath("~/RequireJS.config"))
+```
 
-    </script>
+You can even load different configs based on debug/release:
 
-    <script data-main="@entryPointPath" src="@Url.Content("~/Scripts/require.js")"></script>
-    }
+``` c#
+@if (HttpContext.Current.IsDebuggingEnabled)
+{
+	@Html.RenderRequireJsSetup(Url.Content("~/Scripts"),
+		Url.Content("~/Scripts/require.js"),
+		new [] 
+		{
+			"~/RequireJS.shared.config", 
+			"~/RequireJS.config"
+		})
+}
+else
+{
+	@Html.RenderRequireJsSetup(Url.Content("~/Scripts"),
+		Url.Content("~/Scripts/require.js"),
+		Server.MapPath("~/RequireJS.release.config"))
 }
 ```
 [Original blog post](http://www.stefanprodan.eu/2012/09/intro-requirejs-for-asp-net-mvc/)
