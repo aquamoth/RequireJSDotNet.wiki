@@ -1,0 +1,4 @@
+1. Install the RequireJsNet package
+2. Create an adequate folder structure: the entrypoint for each page will be loaded from ```~/Scripts/Controllers/{area}/{controller}/{action}```. If the action you're rendering is not in an area, replace ```{area}``` with ```root```
+3. Create a configuration file. You can define your configuration in either xml (.config) or json (.json) format. If you don't specify any configuration when rendering, the default will be loaded from ```~/RequireJS.json```. Read more about configuration files here [TODO: insert link].
+4. Using the ```RenderRequireJsSetup``` helper, render the script (generally you want this in your layout file, before you close the body tag). See _LayoutSimple [TODO: insert link] for an example.
