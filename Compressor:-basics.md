@@ -12,5 +12,3 @@ The autocompressor will also generate proper require modules out of your shimmed
 In order to know what files to load at runtime, the autoCompressor will automatically generate another configuration file that will be able to tell us at runtime what bundle should be loaded when. To find them, assuming your configuration file is named ```RequireJS.json```, after a build using the autoCompressor you shouds find a file named ```RequireJS.override.json```. You can also look at this file to debug possible dependency tree generation issues.
 
 You have to keep in mind that if you've set the ```LoadOverrides``` property to true when rendering the require config, if an overload file is present, it will be loaded. If you're trying out the autoCompressor locally, you might want to set that property to false when in debug configuration, for example.
-
-The usage of these
