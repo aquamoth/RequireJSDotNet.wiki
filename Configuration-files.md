@@ -48,7 +48,9 @@ For a better understanding of the various compressor options, see the [compresso
 ```
        "autoBundles": {
          "full": {
-            "outputPath": "bundles\\auto\\",
+            "outputPath": "bundles\\auto\\",  // note the trailing slash, 
+                                              // otherwise it will be considered a filename 
+                                              // and outputted as such
             "include": [
                 {
                     "directory": "\\controllers\\Root\\"
