@@ -2,13 +2,13 @@ There are two formats currently supported for configuration files: JSON and XML 
 
 The JSON configuration is designed so that you can take your current require.js configuration object (if you already have one) and use it without having to modify it. Some advanced options will not be available this way.
 
-The ```RequireJsNet.Examples``` project contains two example configurations (basic and complex [TODO: insert links]).
+The ```RequireJsNet.Examples``` project contains two example configurations ([basic](https://github.com/vtfuture/RequireJSDotNet/blob/master/RequireJsNet.Examples/RequireJS.json) and [complex](https://github.com/vtfuture/RequireJSDotNet/blob/master/RequireJsNet.Examples/RequireJS.complex.json)).
 
 A description of the available configuration options and what their effects are is provided below:
 
-* ```paths```: Compatible with requirejs.js' paths object [TODO: insert link]. The only difference is that you have the posibility of specifying a default bundle [TODO: insert link] at a path level.
+* ```paths```: Compatible with requirejs.js' [paths object](http://requirejs.org/docs/api.html#config-paths). The only difference is that you have the posibility of specifying a [default bundle](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-concepts) at a path level.
 
-* ```shim```: Compatible with require.js' shim object. The only difference is that the init property [TODO: insert link] is not supported.
+* ```shim```: Compatible with require.js' [shim object](http://requirejs.org/docs/api.html#config-shim). The only difference is that the ```init``` property that you can define when configuring require.js via javascript is not supported.
 
 * ```map```: Compatible with require.js' map object
 
@@ -41,7 +41,7 @@ The example below illustrates the possibilities that will work with the parser:
         }
 ```
 
-For a better understanding of the various compressor options, see the compressor documentation [TODO: insert link].
+For a better understanding of the various compressor options, see the [compressor documentation](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-concepts).
 
 * ```autoBundles```: used for defining autoBundles. Example:
 
@@ -61,4 +61,4 @@ For a better understanding of the various compressor options, see the compressor
 
 ```
 
-For a better understanding of the various autoCompressor options, see the autoCompressor documentation [TODO: insert link].
+For a better understanding of the various autoCompressor options, see the [autoCompressor documentation](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-basics) .
