@@ -1,5 +1,7 @@
 [Packages](https://github.com/vtfuture/RequireJSDotNet/wiki/Packages)
 
+[Changes](https://github.com/vtfuture/RequireJSDotNet/wiki/Changes)
+
 [Setup](https://github.com/vtfuture/RequireJSDotNet/wiki/Setup)
 
 [Upgrading to 2.0](https://github.com/vtfuture/RequireJSDotNet/wiki/Upgrading-to-2.0)
