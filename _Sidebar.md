@@ -1,8 +1,15 @@
 [Packages](https://github.com/vtfuture/RequireJSDotNet/wiki/Packages)
+
 [Setup](https://github.com/vtfuture/RequireJSDotNet/wiki/Setup)
+
 [Passing values between ASP.NET and JavaScript] (https://github.com/vtfuture/RequireJSDotNet/wiki/Passing-values-between-ASP.NET-and-JavaScript)
+
 [Rendering the configuration entrypoint](https://github.com/vtfuture/RequireJSDotNet/wiki/Rendering-the-configuration-entrypoint)
+
 [Configuration files](https://github.com/vtfuture/RequireJSDotNet/wiki/Configuration-files)
+
 [Compressor: basic](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-basics)
+
 [Compressor: concepts](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-concepts)
+
 [Compressor: build task](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-build-task)
