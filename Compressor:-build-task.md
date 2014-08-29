@@ -16,3 +16,5 @@ The task can receive the following paramters:
 * ProjectPath - the directory from which configs/scripts are read
 
 * RequireConfigs - the list of require configuration files. Defaults to ```~/RequireJS.json```
+
+* ```EntryPointOverride``` - allows you to override the entrypoint used to load scripts, default is ```ProjectPath + \Scripts\```
