@@ -1,3 +1,5 @@
+[Home](https://github.com/vtfuture/RequireJSDotNet/wiki/)
+
 [Packages](https://github.com/vtfuture/RequireJSDotNet/wiki/Packages)
 
 [Changes](https://github.com/vtfuture/RequireJSDotNet/wiki/Changes)
