@@ -2,6 +2,8 @@
 
 [Setup](https://github.com/vtfuture/RequireJSDotNet/wiki/Setup)
 
+[Upgrading to 2.0](https://github.com/vtfuture/RequireJSDotNet/wiki/Upgrading-to-2.0)
+
 [Passing values between ASP.NET and JavaScript] (https://github.com/vtfuture/RequireJSDotNet/wiki/Passing-values-between-ASP.NET-and-JavaScript)
 
 [Rendering the configuration entrypoint](https://github.com/vtfuture/RequireJSDotNet/wiki/Rendering-the-configuration-entrypoint)
