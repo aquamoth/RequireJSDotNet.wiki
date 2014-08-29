@@ -19,4 +19,4 @@ The object it takes as a parameter has the following properties:
 
 * ProcessConfig: An action that allows you to modify any of the properties defined in the configuration object.
 
-*ProcessOptions: An action that allows you to modify any of the properties defined in the options object
+* ProcessOptions: An action that allows you to modify any of the properties defined in the options object
