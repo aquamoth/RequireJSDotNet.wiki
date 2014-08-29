@@ -20,3 +20,44 @@ The object it takes (of class [RequireRendererConfiguration](https://github.com/
 * ```ProcessConfig```: An action that allows you to modify any of the properties defined in the configuration object.
 
 * ```ProcessOptions```: An action that allows you to modify any of the properties defined in the options object
+
+**Example**
+
+``` cs
+@using RequireJsNet
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- head content -->
+  </head>
+  <body>
+    <!-- body content -->
+
+    @Html.RenderRequireJsSetup(new RequireRendererConfiguration
+    {
+		// the url from where require.js will be loaded
+		RequireJsUrl = Url.Content("~/Scripts/Components/RequireJS/require.js"),
+		// baseUrl to be passed to require.js, will be used when composing urls for scripts
+		BaseUrl = Url.Content("~/Scripts/"),
+		// a list of all the configuration files you want to load
+		ConfigurationFiles = new[] { "~/RequireJS.json" },
+		// root folder for your js controllers, will be used for composing paths to entrypoint
+		EntryPointRoot = "~/Scripts/",
+		// whether we should load overrides or not, used for autoBundles, disabled on debug mode
+		LoadOverrides = !HttpContext.Current.IsDebuggingEnabled,
+		// compute the value you want locale to have, used for i18n
+		LocaleSelector = html => System.Threading.Thread.CurrentThread.CurrentUICulture.Name.Split('-')[0],
+		// instance of IRequireJsLogger
+		Logger = null,
+		// extensability point for the config object
+		ProcessConfig = config => { },
+		// extensability point for the options object
+		ProcessOptions = options => { },
+		// value for urlArgs to be passed to require.js, used for versioning
+		UrlArgs = "v1.0"
+    })
+
+  </body>
+</html>
+```
