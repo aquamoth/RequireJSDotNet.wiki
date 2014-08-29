@@ -10,9 +10,10 @@ A description of the available configuration options and what their effects are 
 
 * ```shim```: Compatible with require.js' [shim object](http://requirejs.org/docs/api.html#config-shim). The only difference is that the ```init``` property that you can define when configuring require.js via javascript is not supported.
 
-* ```map```: Compatible with require.js' map object
+* ```map```: Compatible with require.js' [map object](http://requirejs.org/docs/api.html#config-map).
 
 * ```bundles```: Compatible with require.js' bundles object, though many of the features are not available.
+
 The example below illustrates the possibilities that will work with the parser:
 ```
       "bundles": {
