@@ -2,3 +2,5 @@
 2. Create an adequate folder structure: the entrypoint for each page will be loaded from ```~/Scripts/Controllers/{area}/{controller}/{action}```. If the action you're rendering is not in an area, replace ```{area}``` with ```root```
 3. Create a configuration file. You can define your configuration in either xml (.config) or json (.json) format. If you don't specify any configuration when rendering, the default will be loaded from ```~/RequireJS.json```. Read more about configuration files [here](https://github.com/vtfuture/RequireJSDotNet/wiki/Configuration-files).
 4. Using the [RenderRequireJsSetup helper](https://github.com/vtfuture/RequireJSDotNet/wiki/Rendering-the-configuration-entrypoint), render the script (generally you want this in your layout file, before you close the body tag). See [_LayoutSimple](https://github.com/vtfuture/RequireJSDotNet/blob/master/RequireJsNet.Examples/Views/Shared/_LayoutSimple.cshtml) for an example.
+
+###### A detailed tutorial of the setup process is available on [requirejsnet.veritech.io](http://requirejsnet.veritech.io/setup.html)
