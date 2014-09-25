@@ -10,3 +10,4 @@ Welcome to the RequireJSDotNet wiki!
 * [Compressor: basic](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-basics)
 * [Compressor: concepts](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-concepts)
 * [Compressor: build task](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-build-task)
+* [Compressor: comparison](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-Comparison)
