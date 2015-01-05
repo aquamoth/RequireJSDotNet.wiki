@@ -11,3 +11,4 @@ Welcome to the RequireJSDotNet wiki!
 * [Compressor: concepts](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-concepts)
 * [Compressor: build task](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-build-task)
 * [Compressor: comparison](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-Comparison)
+* [Overriding entry point path generation](https://github.com/vtfuture/RequireJSDotNet/wiki/Overriding-entry-point-path-generation)
