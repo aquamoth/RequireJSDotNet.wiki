@@ -1,6 +1,12 @@
-This Getting Started guide is written for:
+This tutorial describes how to get started using RequireJS.Net in an MVC.Net web application. 
 
-1. Visual Studio 2015
+It is a broad overview of the basic functionality needed to succeed with a real life project and should provide all information required to enable require.js in existing production code, or can work as boiler plate for a new project.
+
+[All code in this tutorial is available on Github here](https://github.com/aquamoth/RequireJS.Net-GettingStarted) and is licensed under the MIT license. At the end of each chapter is a reference to the code at the end of that chapter.
+
+The tutorial is created with:
+
+1. Visual Studio Community 2015 with Update 3
 2. .Net Framework 4.6.1
 3. RequireJS.Net 3.0
 4. Typescript 2.0.6
@@ -13,6 +19,8 @@ Select the ASP.NET 4.6.1 Template **MVC**, and select to only add folders and co
 Click on **Change Authentication** and select **No Authentication**. Again, this is just a demo and we don't need the complexity.
 
 Finally click **OK** to scaffold an empty project. When the project is created you can run it to make sure it is working on your computer. Then stop it and continue the tutorial.
+
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-1)
 
 ## 2. Install basic RequireJS support
 Open the `Package Manager Console`. If it is not already visible you find it in the menu under `View | Other Windows | Package Manager Console`.
@@ -72,6 +80,7 @@ Now run the web application and see how require.js gets loaded and how it in tur
 
 _Since we havn't added any cache-busting techniques yet, you may have to force-reload all scripts in the browser to see your changes come through. Just bear with it a bit longer._
 
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-2)
 
 ## 3. Actually requiring dependencies
 The code above runs in parallell with any scripts manually loaded on the page, and that isn't too helpful. Lets require them as dependencies instead!
@@ -89,6 +98,8 @@ Now register a dependency for the shared layout in **/Scripts/Controllers/Root/H
 	});
 
 Run the web application again and notice how the alert from the layout is called first and then the alert from the `Home/Index` action controller. Now we can start requiring objects and use them to their fullest!
+
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-3)
 
 ## 4. Require JQuery - setting up require.js paths's
 The layout we scaffolded is based on _Bootstrap_ which in turn requires _JQuery_. We need to require those scripts through _require.js_ instead of loading them manually from `_Layout.cshtml`. 
@@ -118,6 +129,8 @@ Then open up **/Views/Shared/_Layout.cshtml** and delete the following rows:
 	@Scripts.Render("~/bundles/bootstrap")
 
 Fire up the web application again and see in the how `jquery-1.10.2.js`, `bootstrap.js` and `respond.js` are required before the alerts are displayed.
+
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-4)
 
 ## 5. Cache-busting the required files
 So far all is well, but you may already have noticed how you need to force the browser to not cache the scripts to see the changes you make. We need to consider two different caching needs though:
@@ -169,6 +182,8 @@ Run the web application in the debugger and see how the requests for our assets 
 
 Open `Web.Config` and locate `<compilation debug="true" ... />`. Temporarily change to `debug="false"` and start the web application **without** debugging (menu `Debug | Start Without Debugging`). See how the assets get retrieved once and are then cached between reloads. Finally recompile the code and see how the assets are again retrieved with a new version number and then cached between reloads. Voila! _Don't forget to reset the debug property to **true** again_.
 		
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-5)
+
 ## 6. Enable bundling and minification in release mode
 When you require all parts of your application it quickly tends to be a lot of scripts to load over the network. To alleviate this _require.js_ provides a `node.js`compression tool called `r.js` that bundles the scripts into single files. `RequireJS.Net` has its own compressor tool that is better integrated into `Visual Studio` and we will use that instead.
 
@@ -214,6 +229,8 @@ Start the web application without debugging (ie. set `debug="false"` again) and 
 
 **NOTE:** If you for some reason want to bundle files without compressing them, you set `compressionType="none"` instead of `"standard"` in _RequireJS.json_.
 
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-6)
+
 ## 7. Install TypeScript support
 Some of us just love `TypeScript` and want to use it together with `require.js`.
 
@@ -225,6 +242,8 @@ The project doesn't really support TypeScript until you create your first typesc
 
 You can now delete **test.ts** again. We only used this file to force TypeScript to be configured properly.
 	
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-7)
+
 ## 8. Using RequireJS.Net with Typescript
 Now lets configure TypeScript to generate `AMD` files, which is the format require.js uses. Open the `Properties` dialog for the **Getting Started** project. You should be able to select the `TypeScript Build` tab to the left under `Code Analysis`. If you don't see it TypeScript is not yet enabled for the project.
 
@@ -251,6 +270,8 @@ Replace **/Scripts/Controllers/Root/Home/Index.js** in similar fashion with its 
 
 Run the web application again. See how the alert boxes now include text text `TS`.
 
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-8)
+
 ## 9. Requiring and using a module
 You are now ready to further extend your application. Place your components under _/Scripts/Components/_ and import them into your controllers with `import` statements. While most of this syntax is outside the scope of this article, here is a simple final example of that.
 
@@ -276,3 +297,5 @@ And finally change **Home/Index.ts** to this:
 Run the application again and see how both scripts alerts the user through the same component, and that it is only loaded in the browser once.
 
 **NOTE:** You should also exclude the new _Log_ component from the `autoBundle` _rootBundle_ since it will already be available from the _layoutBundle_. I leave that as an exercise for the reader. :)
+
+[Download the code after this step](https://github.com/aquamoth/RequireJS.Net-GettingStarted/releases/tag/step-9)
