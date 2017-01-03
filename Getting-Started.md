@@ -27,8 +27,6 @@ Create a new shared partial view for enabling require.js on pages. We call it **
 
 	@using RequireJsNet
 	@using RequireJsNet.Configuration
-	@using RequireJsNet
-	@using RequireJsNet.Configuration
 	@Html.RenderRequireJsSetup(new RequireRendererConfiguration
 	{
 		// the url from where require.js will be loaded
