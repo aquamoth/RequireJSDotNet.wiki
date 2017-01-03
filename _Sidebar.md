@@ -1,21 +1,21 @@
-[Home](https://github.com/vtfuture/RequireJSDotNet/wiki/)
+[Home](Home)
 
-[Packages](https://github.com/vtfuture/RequireJSDotNet/wiki/Packages)
+[Packages](Packages)
 
-[Changes](https://github.com/vtfuture/RequireJSDotNet/wiki/Changes)
+[Changes](Changes)
 
-[Setup](https://github.com/vtfuture/RequireJSDotNet/wiki/Setup)
+[Setup](Setup)
 
-[Upgrading to 2.0](https://github.com/vtfuture/RequireJSDotNet/wiki/Upgrading-to-2.0)
+[Upgrading to 2.0](Upgrading-to-2.0)
 
-[Passing values between ASP.NET and JavaScript] (https://github.com/vtfuture/RequireJSDotNet/wiki/Passing-values-between-ASP.NET-and-JavaScript)
+[Passing values between ASP.NET and JavaScript] (Passing-values-between-ASP.NET-and-JavaScript)
 
-[Rendering the configuration entrypoint](https://github.com/vtfuture/RequireJSDotNet/wiki/Rendering-the-configuration-entrypoint)
+[Rendering the configuration entrypoint](Rendering-the-configuration-entrypoint)
 
-[Configuration files](https://github.com/vtfuture/RequireJSDotNet/wiki/Configuration-files)
+[Configuration files](Configuration-files)
 
-[Compressor: basic](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-basics)
+[Compressor: basic](Compressor%3A-basics)
 
-[Compressor: concepts](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-concepts)
+[Compressor: concepts](Compressor%3A-concepts)
 
-[Compressor: build task](https://github.com/vtfuture/RequireJSDotNet/wiki/Compressor:-build-task)
+[Compressor: build task](Compressor%3A-build-task)
